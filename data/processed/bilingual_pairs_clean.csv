@@ -1,0 +1,8 @@
+id,source_text,target_text,source_lang,target_lang,collected_from,is_near_duplicate
+1,"Hello, how are you today?",Hello greeting placeholder,en,mfz,synthetic_demo,False
+3,The river is flowing very fast this season.,River statement placeholder,en,mfz,synthetic_demo,True
+4,the river is flowing very fast this season,River statement placeholder (lowercase variant),en,mfz,synthetic_demo,True
+6,My family lives near the cattle camp.,Family cattle camp placeholder,en,mfz,synthetic_demo,False
+8,We will plant sorghum after the rains begin.,Sorghum planting placeholder,en,mfz,synthetic_demo,True
+9,WE WILL PLANT SORGHUM AFTER THE RAINS BEGIN.,Sorghum planting placeholder (case variant),en,mfz,synthetic_demo,True
+10,The children walked to school early in the morning.,School morning placeholder,en,mfz,synthetic_demo,False

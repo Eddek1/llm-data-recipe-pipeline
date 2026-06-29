@@ -1,0 +1,3 @@
+id,source_text,target_text,source_lang,target_lang,collected_from,is_near_duplicate
+6,My family lives near the cattle camp.,Family cattle camp placeholder,en,mfz,synthetic_demo,False
+10,The children walked to school early in the morning.,School morning placeholder,en,mfz,synthetic_demo,False

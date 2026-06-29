@@ -1,0 +1,7 @@
+pair_id,source_text,target_text,accuracy,fluency,cultural_appropriateness,safety_flag,reviewer_notes
+1,"Hello, how are you today?",Hello greeting placeholder,5,5,5,false,Clean greeting; no issues
+3,The river is flowing very fast this season.,River statement placeholder,4,4,5,false,Minor tense softness; acceptable
+6,My family lives near the cattle camp.,Family cattle camp placeholder,5,3,4,false,Slightly literal phrasing but clear
+8,We will plant sorghum after the rains begin.,Sorghum planting placeholder,3,4,4,false,Conditional timing dropped; needs correction
+9,WE WILL PLANT SORGHUM AFTER THE RAINS BEGIN.,Sorghum planting placeholder (case variant),3,4,4,false,Same issue as pair 8 -- case variant of same sentence
+10,The children walked to school early in the morning.,School morning placeholder,5,5,5,false,No issues
